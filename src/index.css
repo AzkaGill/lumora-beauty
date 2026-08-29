@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  background-color: #120e0c;
+  color: #f7efe7;
+  color-scheme: dark;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: #5c2c38;
+  color: #f7efe7;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #120e0c;
+}
+::-webkit-scrollbar-thumb {
+  background: #3a2e26;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c68a93;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #b76e79;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #241c17 0px, #322721 40px, #241c17 80px);
+  background-size: 600px 100%;
+  animation: shimmer 1.6s infinite linear;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
